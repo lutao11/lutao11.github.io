@@ -1,168 +1,163 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1">
-
-  <title>Tao Lu | Personal Website</title>
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic website of Tao Lu, economist and researcher.">
+  <title>Tao Lu | Home</title>
+  <!-- Icon libraries: Font Awesome and Academicons (pinned versions). -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
-<body>
-
-  <!-- Navigation -->
+<body class="home-page">
   <header class="site-header">
-    <div class="nav-container">
-
-      <a class="site-name" href="index.html">
-        Tao Lu
-      </a>
-
-      <nav class="nav-links"
-           aria-label="Main navigation">
-        <a href="index.html" class="active"
-           aria-current="page">Home</a>
+    <nav class="nav-container" aria-label="Main navigation">
+      <a class="site-name" href="index.html">Tao Lu</a>
+      <div class="nav-links">
+        <a href="index.html" class="active" aria-current="page">Home</a>
         <a href="research.html">Research</a>
         <a href="teaching.html">Teaching</a>
-        <a href="files/Tao_Lu_CV.pdf"
-           target="_blank"
-           rel="noopener noreferrer">CV</a>
-      </nav>
-
-    </div>
+        <a href="cv.html">CV</a>
+      </div>
+    </nav>
   </header>
 
-  <!-- Introduction -->
-  <section class="hero">
-    <div class="container">
-
-      <h1>Tao Lu</h1>
-
-      <div class="subtitle">
-        Personal Website
+  <main class="container home-layout">
+    <aside class="profile-sidebar" aria-label="Academic profile">
+      
+      <!-- Profile Photo -->
+      <img class="profile-photo" src="images/profile.jpeg" alt="Portrait of Tao Lu">
+      
+    <!-- Name and academic credentials -->
+      <h1 class="profile-name">Tao Lu</h1>
+      
+      <div class="profile-credentials">
+        <div class="profile-degree">Ph.D. Candidate in Economics</div>
+        <div>Colorado State University</div>
       </div>
 
-      <p>
-        Welcome to my personal website.
-        Here you can learn more about my
-        academic background, research,
-        and teaching experience.
-      </p>
+      <!-- LINKS: Replace each placeholder <a aria-disabled="true"> with
+           a working <a href="..."> (remove aria-disabled="true").
+           Email href format: mailto:YOUR_EMAIL_ADDRESS.
+           For external profiles, optionally add target="_blank" rel="noopener noreferrer".
+           GitHub is set to the account associated with your website repository.
+      -->
+      <ul class="profile-links">
+        <li>
+          <a href="mailto:tao.lu@colostate.edu">
+            <!-- The email icon is obtained from Font Awesome. Platforms' icons are official icons. -->
+            <i aria-hidden="true" style="
+              display: block;
+              width: 20px;
+              height: 20px;
+              flex: 0 0 20px;
+              background-color: currentColor;
+              mask: url('images/envelope-regular-full.svg') center / contain no-repeat;
+            "></i>
+            <!-- To use online icon libraries, replace the above line with this:
+            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+            -->
+            <span>tao.lu@colostate.edu</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=D29prGAAAAAJ" target="_blank" rel="noopener noreferrer">
+            <img src="images/Google_Scholar_logo.svg" alt="" aria-hidden="true">
+            <!-- To use online icon libraries, replace the above line with this:
+            <i class="ai ai-google-scholar" aria-hidden="true"></i>
+            -->
+            <span>Google Scholar</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://orcid.org/0009-0009-8230-9944" target="_blank" rel="noopener noreferrer">
+            <img src="images/ORCID-iD_icon_vector.svg" alt="" aria-hidden="true">
+            <!-- To use online icon libraries, replace the above line with this:
+            <i class="ai ai-orcid" aria-hidden="true"></i>
+            -->
+            <span>ORCID</span>
+          </a>
+        </li>
+        <!--
+        <li>
+          <a aria-disabled="true">
+            <img src="images/LinkedIn_icon.svg" alt="" aria-hidden="true">
+          -->
+            <!-- To use online icon libraries, replace the above line with this:
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            -->
+        <!--
+            <span>LinkedIn</span>
+          </a>
+        </li>
+        -->
+        <li>
+          <a href="https://github.com/lutao11" target="_blank" rel="noopener noreferrer">
+            <img src="images/GitHub_Invertocat_Black.svg" alt="" aria-hidden="true">
+            <!-- To use online icon libraries, replace the above line with this:            
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            -->
+            <span>GitHub</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
 
-      <a href="research.html"
-         class="button button-primary">
-        Explore Research
-      </a>
+    <div class="home-main">
+      <!-- BIOGRAPHY: Illustrative text from the approved mockup. Replace with your final biography.
+           Update the first sentence when your degree is formally conferred. -->
+      <section class="home-section" aria-labelledby="about-heading">
+        <h2 id="about-heading" class="home-about-heading">About Me</h2>
+        <div class="section-accent" aria-hidden="true"></div>
+        <p>
+          I am a Ph.D. candidate in Economics at Colorado State University, expecting to graduate in December 2026.
+        </p>
+        <p>
+          My research focuses on environmental and resource economics, regional economics, and applied economic modeling, 
+          with an emphasis on the economic impacts of natural disasters and public policies.
+        </p>
+        <p>
+          I am a Ph.D. candidate in Economics at Colorado State University. Prior to my doctoral studies, 
+          I earned an M.A. in Economics from Syracuse University, 
+          an M.S. in Business Enterprise from Fordham University, 
+          and a B.B.A. (Honors) from Beijing Normal–Hong Kong Baptist University.
+        <!--    
+          am a PhD student in the Economic Department of Colorado State University. 
+          I originally came from Guangzhou, China, where I earned my Bachelor’s Degree in Business Administration (with concentration on Finance). 
+          After that, I pursued a Master Degree in Business Enterprise in Fordham University, New York, because of my interest in business. 
+          Then, I worked in a private equity firm. It was a very interesting experience as I investigated the start-up companies and communicated with the entrepreneurs. 
+          But, during the work, I realized that I needed to enhance my knowledge of economics and research skills. Therefore, here I am in CSU pursuing my PhD degree!
+          Before I came here, I also earned a Master Degree in Economics in Syracuse University, New York. 
+          I developed my passion for teaching as I worked as a teaching assistant back then and I even love it more after I came to CSU.
+          During my study in CSU, I involve in several research projects. I used to work for Dr. Edward Barbier on the topic of natural resource, 
+          international finance and economic development.
+          Currently, I am working for the Center for Risk-Based Community Resilience Planning under Dr. Harvey Cutler. 
+          The projects are funded by the National Institute of Standards and Technology (NIST) and our task is to 
+          estimate the economic impacts of natural disasters, including flood (due to sea-level rising) and hurricane, 
+          on regional economy. We also project the trajectory of recovery in key economic factors 
+          like domestic production and household income after the disasters under different scenarios, 
+          such as post-disaster inflow of federal relief money.
+          Outside of teaching and research, I love to travel, hike trails, and play badminton.
+        -->
+        </p>
+      </section>
 
-      <a href="files/Tao_Lu_CV.pdf"
-         class="button button-secondary"
-         target="_blank"
-         rel="noopener noreferrer">
-        View CV
-      </a>
-
+      <!-- RESEARCH INTERESTS: Illustrative list; revise as needed. -->
+      <section class="home-section" aria-labelledby="interests-heading">
+        <h2 id="interests-heading">Research Interests</h2>
+        <div class="section-accent" aria-hidden="true"></div>
+        <ul class="home-interests">
+          <li>Regional Economics</li>
+          <li>Applied Macroeconomics</li>
+          <li>International Trade</li>
+          <li>Energy Economics</li>
+          <li>Economics of Natural Disasters</li>
+        </ul>
+      </section>
     </div>
-  </section>
-
-  <main class="container">
-
-    <!-- About Me -->
-    <section class="content-section" id="about">
-
-      <h2>About Me</h2>
-      <div class="section-accent"></div>
-
-      <p class="section-text">
-        I'm Tao Lu. This website introduces
-        my academic background, professional
-        interests, and selected work.
-      </p>
-
-      <p class="section-text">
-        More information about my education,
-        research interests, and professional
-        experience will be added here.
-      </p>
-
-    </section>
-
-    <!-- Research and Teaching -->
-    <section class="content-section">
-
-      <h2>Research &amp; Teaching</h2>
-      <div class="section-accent"></div>
-
-      <div class="card-grid">
-
-        <div class="card">
-          <h3>Research</h3>
-
-          <p>
-            Explore my job market paper,
-            research experience, publications,
-            and ongoing research projects.
-          </p>
-
-          <a href="research.html">
-            View Research &rarr;
-          </a>
-        </div>
-
-        <div class="card">
-          <h3>Teaching</h3>
-
-          <p>
-            Learn more about my teaching
-            experience, courses, and
-            teaching philosophy.
-          </p>
-
-          <a href="teaching.html">
-            View Teaching &rarr;
-          </a>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="content-section">
-
-      <h2>Contact</h2>
-      <div class="section-accent"></div>
-
-      <p class="section-text">
-        Feel free to explore my academic work
-        and connect with me professionally.
-      </p>
-
-      <div class="contact-links">
-
-        <a href="https://github.com/lutao11"
-           target="_blank"
-           rel="noopener noreferrer">
-          GitHub Profile
-        </a>
-
-        <a href="files/Tao_Lu_CV.pdf"
-           target="_blank"
-           rel="noopener noreferrer">
-          Curriculum Vitae
-        </a>
-
-      </div>
-
-    </section>
-
   </main>
 
-  <!-- Footer -->
-  <footer>
-    &copy; 2026 Tao Lu
-  </footer>
-
+  <footer>© 2026 Tao Lu</footer>
 </body>
 </html>

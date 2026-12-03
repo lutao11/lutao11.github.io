@@ -1,0 +1,22 @@
+/* Oxford Navy & Gold — color variables only. */
+:root {
+  --color-background: #FFFFFF;
+  --color-heading: #142D4E;
+  --color-text: #303B49;
+  --color-secondary: #49586B;
+  --color-link: #345C88;
+  --color-accent: #A68B5B;
+  --color-border: #E3E7EC;
+  --color-header-background: #142D4E;
+  --color-header-text: #FFFFFF;
+  --color-footer-background: #142D4E;
+  --color-footer-text: #FFFFFF;
+  --color-button-text: #FFFFFF;
+  --color-button-hover: #274768;
+  --color-button-border: #B8C7D5;
+  --color-button-secondary-hover: #F1F5F9;
+  --color-card-shadow: rgba(0, 0, 0, 0.06);
+  --color-photo-background: #E8EDF2;
+  --color-photo-placeholder: #A6B5C5;
+  --color-photo-label: #FFFFFF;
+}
