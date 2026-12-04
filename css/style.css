@@ -371,9 +371,10 @@ h2 {
 }
 
 .section-text {
-  max-width: 850px;
+  max-width: none;
   font-size: 16px;
   color: var(--color-secondary);
+  text-align: justify;
 }
 
 .card-grid {
@@ -449,6 +450,11 @@ h2 {
 .course:last-child {
   border-bottom: none;
   padding-bottom: 0;
+}
+
+.course-list:has(+ .teaching-affiliation) .course:last-child {
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 18px;
 }
 
 .course h3 {
@@ -566,8 +572,49 @@ h2 {
   margin-bottom: 0;
 }
 
+/* ==================================================
+   13. RESEARCH PAGE — WORK IN PROGRESS
+   ================================================== */
+
+.working-paper {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.working-paper:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.working-paper-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--color-text);
+  margin: 0 0 6px;
+}
+
+.paper-abstract summary {
+  font-size: 14px;
+  color: var(--color-link);
+  cursor: pointer;
+  width: fit-content;
+}
+
+.paper-abstract summary:hover {
+  text-decoration: underline;
+}
+
+.paper-abstract p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-text);
+  margin: 12px 0 0;
+  text-align: justify;
+}
+
 /* ========================================
-   13. FOOTER
+   14. FOOTER
    ======================================== */
 footer {
   margin-top: 60px;
@@ -588,7 +635,7 @@ footer a {
 }
 
 /* ========================================
-   14. RESPONSIVE DESIGN
+   15. RESPONSIVE DESIGN
    ======================================== */
 /* Stack the homepage at tablet/mobile widths. */
 @media (max-width: 800px) {
@@ -609,6 +656,14 @@ footer a {
   :root {
     --container-padding: 22px;
   }
+
+/* Avoid creating excessively large spaces between words on narrow screens. */
+@media (max-width: 700px) {
+  .section-text,
+  .paper-abstract p {
+    text-align: left;
+  }
+}
 
   .nav-container {
     flex-direction: column;
@@ -636,7 +691,7 @@ footer a {
 }
 
 /* ========================================
-   CV PAGE
+   16. CV PAGE
    ======================================== */
 
 section.cv-section {
