@@ -718,6 +718,24 @@ section.cv-section {
   text-align: right;
 }
 
+.cv-download a {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--color-heading);
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.cv-download a:hover {
+  background-color: var(--color-link);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
 /* Embedded PDF viewer */
 .cv-viewer {
   display: block;
